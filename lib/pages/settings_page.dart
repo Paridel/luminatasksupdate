@@ -12,6 +12,7 @@ class SettingsPage extends StatelessWidget {
     final DatabaseHelper _dbHelper = DatabaseHelper();
 
     return Scaffold(
+      backgroundColor: Colors.white,
       appBar: AppBar(
         iconTheme: IconThemeData(color: Color.fromARGB(255, 255, 164, 15)),
         title: const Text(

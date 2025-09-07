@@ -38,14 +38,14 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         fontFamily: 'MyCustomFont',
         colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.deepPurple,
+          seedColor: Color.fromARGB(255, 0, 32, 85),
           brightness: Brightness.light,
         ),
         useMaterial3: true,
       ),
       darkTheme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.deepPurple,
+          seedColor: Color.fromARGB(255, 0, 32, 85),
           brightness: Brightness.dark,
         ),
         useMaterial3: true,
